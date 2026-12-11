@@ -10,6 +10,10 @@ On a portrait screen, Facebook keeps the feed in a narrow column of about 680px.
 | :---: | :---: | :---: |
 | <img src="screenshots/before.jpg" width="280"> | <img src="screenshots/after.jpg" width="280"> | <img src="screenshots/after-rail.jpg" width="280"> |
 
+| Media viewer (comments hidden) | Media viewer (comments open) |
+| :---: | :---: |
+| <img src="screenshots/viewer-hidden.jpg" width="280"> | <img src="screenshots/viewer-comments.jpg" width="280"> |
+
 ## Features
 
 - **Wider feed.** The feed, the post composer, stories and the posts themselves stretch to fill the free space on the right.
@@ -23,7 +27,8 @@ On a portrait screen, Facebook keeps the feed in a narrow column of about 680px.
   - By default, comments open in a **floating card** over the media, like YouTube Shorts. The media keeps its size, and the card fades in at the bottom center.
   - **Drag the handle** on top of the card to resize it. Your height is remembered across viewers. Double-click the handle to go back to the default height.
   - Alternative layouts (`viewerLayout: 'auto'`): in portrait, comments slide up as a **bottom sheet** and the media shrinks to fit the space above it. The sheet's height is based on the first media's shape and then stays the same while you browse. In landscape, comments appear in a side panel.
-  - Each newly opened viewer starts with comments hidden.
+  - Facebook's own comment scroll areas are flattened, so the card keeps the same height whatever the number of comments.
+  - Each newly opened viewer starts with comments hidden, and Facebook's loading placeholder is hidden while the viewer opens.
 - **Sensible width in landscape.** When the sidebar is collapsed in landscape, the feed is limited to 1100px by default, so images don't become huge.
 
 ## Installation
@@ -72,6 +77,7 @@ Facebook loads the feed progressively, so a `MutationObserver` re-applies the ch
 
 - In rail mode, some footer text (privacy links) at the bottom of the sidebar may still be partly visible behind the toggle button.
 - In rail mode the sidebar shows icons only. Hover tooltips are not added yet.
+- When a media viewer opens, Facebook's loading placeholder (with a grey comments column) may still flash briefly.
 - Facebook changes its layout often. If something looks off, set `debug: true` and check the console.
 
 ## Author

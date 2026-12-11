@@ -7,7 +7,7 @@ Userscripts that improve popular websites, mainly for people who use a **portrai
 | Script | What it does | Install |
 | --- | --- | --- |
 | [Better Portrait - YouTube](better-portrait-youtube/) | Moves live chat below the video, in place of recommended videos. The chat is collapsible, and theater mode uses the full width. | [Install](https://github.com/S4ltF1sh/tampermonkey-scripts/raw/develop/better-portrait-youtube/better-portrait-youtube.user.js) |
-| [Better Portrait - Facebook](better-portrait-facebook/) | Stretches the feed to fill the empty space. The left sidebar can collapse into an icon rail (Alt+R). | [Install](https://github.com/S4ltF1sh/tampermonkey-scripts/raw/develop/better-portrait-facebook/better-portrait-facebook.user.js) |
+| [Better Portrait - Facebook](better-portrait-facebook/) | Stretches the feed to fill the empty space. The left sidebar can collapse into an icon rail (Alt+R). The photo/video viewer hides comments by default and shows them in a floating card (Alt+C). | [Install](https://github.com/S4ltF1sh/tampermonkey-scripts/raw/develop/better-portrait-facebook/better-portrait-facebook.user.js) |
 
 Each script's folder has a README with screenshots, configuration options and known limitations.
 
