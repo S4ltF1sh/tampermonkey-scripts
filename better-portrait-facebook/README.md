@@ -10,9 +10,9 @@ On a portrait screen, Facebook keeps the feed in a narrow column of about 680px.
 | :---: | :---: | :---: |
 | <img src="screenshots/before.jpg" width="280"> | <img src="screenshots/after.jpg" width="280"> | <img src="screenshots/after-rail.jpg" width="280"> |
 
-| Media viewer (comments hidden) | Media viewer (comments open) |
-| :---: | :---: |
-| <img src="screenshots/viewer-hidden.jpg" width="280"> | <img src="screenshots/viewer-comments.jpg" width="280"> |
+| Media viewer: before | After (comments hidden) | After (comments open) |
+| :---: | :---: | :---: |
+| <img src="screenshots/viewer-before.jpg" width="280"> | <img src="screenshots/viewer-hidden.jpg" width="280"> | <img src="screenshots/viewer-comments.jpg" width="280"> |
 
 ## Features
 
