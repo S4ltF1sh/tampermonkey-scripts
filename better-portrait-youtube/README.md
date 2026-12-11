@@ -6,10 +6,9 @@ By default, YouTube puts live chat in a narrow column to the right of the player
 
 ## Screenshots
 
-
 | Before | After (chat open) | After (chat collapsed) |
-| :------: | :-----------------: | :----------------------: |
-|        |                  |                        |
+| :---: | :---: | :---: |
+| <img src="screenshots/before.jpg" width="280"> | <img src="screenshots/after-chat-open.jpg" width="280"> | <img src="screenshots/after-chat-collapsed.jpg" width="280"> |
 
 ## Features
 
